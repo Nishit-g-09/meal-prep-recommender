@@ -31,10 +31,10 @@ So the model does not beat a simple baseline on this amount of data, and I don't
 
 ## Limits
 
-- It is a small sample: 52 days and one person.
-- About 10 of the not-good days were filled in from memory, not logged live (they are marked as `recalled` in a `source` column). Recalled bad days probably over-represent sugary and fast-food dishes.
+- It is a small sample: 52 logged days (1 Aug to 11 Sep 2026) and one person.
+- About 10 of the not-good days were filled in from memory, not logged live. Recalled bad days probably over-represent sugary and fast-food dishes.
 - Every dish shares its day with several others, so a dish's share says nothing about cause.
-- Dishes with 3 to 5 logged days have rankings that can change quickly with a few new days.
+- 45 of the 82 dishes on my menu have fewer than 3 logged days, so they are not ranked and only appear in the try list. Dishes with 3 to 5 logged days have rankings that can change quickly with a few new days.
 - Match and heavy days use the same tag rules, so their pools come out identical.
 - The pools are a snapshot. After new data is logged, I rerun the notebook and paste the new `pools` table in. I also have to extend the `schedule` tab by hand.
 
